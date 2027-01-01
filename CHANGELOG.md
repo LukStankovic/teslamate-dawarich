@@ -5,6 +5,13 @@ See the [GitHub Releases](https://github.com/LukStankovic/teslamate-dawarich/rel
 
 <!-- new releases inserted below this line -->
 
+## v0.2.3 — 2027-01-01
+
+Maintenance: updated MQTT library with a reconnect fix, newer PostgreSQL driver, Go 1.27.5 and Alpine 3.25. Works with Dawarich 1.26 and TeslaMate 4.6.
+
+**Full Changelog**: https://github.com/LukStankovic/teslamate-dawarich/compare/v0.2.2...v0.2.3
+
+
 ## v0.2.2 — 2026-10-25
 
 Maintenance release, no behaviour change. Built with Go 1.27.3, which fixes security issues in `crypto/x509`, and with updated dependencies (pgx 5.11.0, paho.mqtt.golang 1.5.1).
